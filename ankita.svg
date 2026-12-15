@@ -1,0 +1,26 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="220" viewBox="0 0 900 220">
+  <defs>
+    <pattern id="pixels" width="18" height="18"
+             patternUnits="userSpaceOnUse">
+      <rect width="13" height="13" rx="2" fill="#39d353"/>
+    </pattern>
+
+    <mask id="letters">
+      <rect width="900" height="220" fill="black"/>
+      <text x="450" y="153"
+            text-anchor="middle"
+            font-family="monospace"
+            font-size="130"
+            font-weight="900"
+            letter-spacing="5"
+            fill="white">ANKITA</text>
+    </mask>
+  </defs>
+
+  <rect width="900" height="220" rx="16" fill="#0d1117"/>
+
+  <rect x="30" y="25" width="840" height="170"
+        fill="url(#pixels)" mask="url(#letters)"/>
+</svg>
